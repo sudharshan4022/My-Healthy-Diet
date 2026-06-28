@@ -1,0 +1,6 @@
+{
+  "name": "My Healthy Diet",
+  "description": "AI-powered personal health and nutrition dashboard that delivers personalized daily health scores, interactive charts, food scans, meal plans, and daily health coach summaries.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
